@@ -1,8 +1,8 @@
 # Som Sagar
 
 > Som Sagar is a computer science PhD student at Arizona State University (LENS Lab), advised by Ransalu Senanayake.
-> He was a student researcher at Google in summer 2026, working on post-training and agentic workflow routing,
-> and a machine learning research intern at LinkedIn in 2025, working on preference RL for LLM agents.
+> In summer 2026, he worked on post-training and agentic workflow routing as a student researcher on Google’s Applied AI (AAI) team.
+> In summer 2025, he worked on preference optimization and reinforcement learning for LLM agents as a machine learning research intern on LinkedIn’s Agents Platform team.
 > His research is on reinforcement learning for post-training and agentic LLM systems, and on failure diagnosis,
 > red teaming, and safety evaluation of foundation models, vision-language models, and robot manipulation policies.
 > He holds a B.Tech (Honors) in Computer Science from IIIT Kottayam. Contact: ssagar6@asu.edu
