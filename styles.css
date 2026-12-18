@@ -220,13 +220,13 @@ margin: auto;
     max-height: 200px;
 }
 
-.news-scroll-container td[width='10%'] {
+.news-scroll-container td:first-child {
     white-space: nowrap;
     width: auto !important;
     padding-right: 8px;
 }
 
-.news-scroll-container td[width='90%'] {
+.news-scroll-container td:last-child {
     width: auto !important;
 }
 
@@ -259,6 +259,7 @@ overflow-y: scroll;
 padding-right: 5px;
 margin-top: 4px;
 }
+.news-scroll-container td:last-child { text-wrap: pretty; }
 .news-scroll-container::-webkit-scrollbar { width: 8px; }
 .news-scroll-container::-webkit-scrollbar-track { background-color: #f0f0f0; border-radius: 4px; }
 .news-scroll-container::-webkit-scrollbar-thumb { background-color: #c1c1c1; border-radius: 4px; }
@@ -288,7 +289,7 @@ body:not(.dark) .bio-text {
   color: #000;
 }
 body:not(.dark) .news-item-title {
-  color: #1E88E5;
+  color: #2062a5;
 }
 body:not(.dark) name {
   color: #000;
@@ -443,6 +444,8 @@ body.dark .profile-pic-container img {
 
 /* --- SIMPLE ICON TOGGLE --- */
 #theme-toggle-btn {
+  border: 0;
+  display: grid;
   position: fixed;
   top: 20px;
   right: 25px;
@@ -527,6 +530,12 @@ body.dark details.bib pre, body.dark pre.bib-static { background-color: #333; co
 /* Sub-pages */
 .breadcrumb { font-size: 13px; color: #777; margin: 18px 0 10px 0; }
 body.dark .breadcrumb { color: #999; }
+
+/* Leave room for the fixed theme button beside the breadcrumb. */
+@media (max-width: 1060px) {
+  .paper-page .breadcrumb { min-height: 42px; padding-right: 60px; }
+}
+
 .paper-page h1 { font-size: 24px; line-height: 1.3; margin: 0 0 8px 0; }
 body:not(.dark) .paper-page h1 { color: #000; }
 body.dark .paper-page h1 { color: #f5f5f5; }

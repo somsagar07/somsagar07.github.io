@@ -1,6 +1,6 @@
 # Som Sagar
 
-> Som Sagar is a computer science PhD student at Arizona State University (LENS Lab), advised by Ransalu Senanayake,
+> Som Sagar is a computer science PhD student at Arizona State University (LENS Lab), advised by Ransalu Senanayake.
 > He was a student researcher at Google in summer 2026, working on agentic workflow
 > routing, and a machine learning research intern at LinkedIn in 2025, working on preference RL for LLM agents.
 > His research is on reinforcement learning for post-training and agentic LLM systems, and on failure diagnosis,
@@ -27,6 +27,7 @@
 
 ## Publications
 
+- [Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction](https://somsagar07.github.io/papers/shift/) — ICLR 2027. SHIFT predicts how well different combinations of agents, tools, and instructions will work for each query, then runs only the system it selects.
 - [RoboMD: Uncovering Robot Vulnerabilities through Semantic Potential Fields](https://somsagar07.github.io/papers/robomd/) — ICLR 2026. RoboMD trains a deep reinforcement learning policy to navigate a vision-language embedding space, structured as a potential field of successes and failures, to discover vulnerabilities in robot manipulation policies without real-world trials — up to 23% more unique vulnerabilities than vision-language baselines.
 - [PAC Bench: Do Foundation Models Understand Prerequisites for Executing Manipulation Policies?](https://somsagar07.github.io/papers/pac-bench/) — NeurIPS 2025. PAC Bench is a benchmark of over 30,000 annotations that tests whether vision-language models understand the object Properties, action Affordances, and physical Constraints required for reliable robot manipulation.
 - [Failures Are Fated, But Can Be Faded: Characterizing and Mitigating Unwanted Behaviors in Large-Scale Vision and Language Models](https://somsagar07.github.io/papers/failures-are-fated/) — ICML 2024. A deep reinforcement learning method that explores and maps the failure landscape of large-scale vision and language models, then restructures that landscape with limited human feedback to mitigate accuracy failures, social biases, and misalignment.

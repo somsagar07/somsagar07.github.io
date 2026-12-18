@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
 <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
-<link rel="stylesheet" href="../../styles.css?v=3">
+<link rel="stylesheet" href="../../styles.css?v=5">
 <link rel="icon" type="image/png" href="../../images/profile_old.png">
 <link rel="apple-touch-icon" href="../../images/profile_old.png">
 <!-- GoatCounter: cookieless, no personal data, private dashboard -->
@@ -138,7 +138,7 @@
   "sameAs": [
     "https://arxiv.org/abs/2506.23725",
     "https://pacbench.github.io/",
-    "https://huggingface.co/Pacbench"
+    "https://huggingface.co/datasets/lens-lab/pacbench"
   ],
   "isPartOf": {
     "@type": "PublicationEvent",
@@ -181,7 +181,7 @@
 </script>
 </head>
 <body class="paper-page">
-<div id="theme-toggle-btn" title="Toggle dark/light mode"><span class="material-icons" id="themeToggleIcon">light_mode</span></div>
+<button type="button" id="theme-toggle-btn" aria-label="Toggle dark mode"><span class="material-icons" aria-hidden="true" id="themeToggleIcon">light_mode</span></button>
 <table style="max-width: 900px; width: 90%; margin: auto;" border="0" cellspacing="0" cellpadding="0"><tr><td>
 <nav class="breadcrumb"><a href="../../">Som Sagar</a> &rsaquo; <a href="../../papers/">Publications</a> &rsaquo; PAC Bench</nav>
 <h1>PAC Bench: Do Foundation Models Understand Prerequisites for Executing Manipulation Policies?</h1>
@@ -191,7 +191,7 @@
 <p class="description" style="font-style:normal;"><strong>In one sentence.</strong> PAC Bench is a benchmark of over 30,000 annotations that tests whether vision-language models understand the object Properties, action Affordances, and physical Constraints required for reliable robot manipulation.</p>
 <p><a href="https://arxiv.org/abs/2506.23725" class="btn btn-publication" target="_blank" rel="noopener"><span class="material-icons">picture_as_pdf</span> PDF</a>
 <a href="https://pacbench.github.io/" class="btn btn-publication" target="_blank" rel="noopener"><span class="material-icons">language</span> Project Page</a>
-<a href="https://huggingface.co/Pacbench" class="btn btn-publication" target="_blank" rel="noopener"><span class="material-icons">dataset</span> Dataset</a>
+<a href="https://huggingface.co/datasets/lens-lab/pacbench" class="btn btn-publication" target="_blank" rel="noopener"><span class="material-icons">dataset</span> Dataset</a>
 </p>
 <h2>Abstract</h2>
 <p class="abstract">Vision-Language Models (VLMs) are increasingly pivotal for generalist robot manipulation, enabling tasks such as physical reasoning, policy generation, and failure detection. However, their proficiency in these high-level applications often assumes a deep understanding of low-level physical prerequisites, a capability that is largely unverified. To perform actions reliably, robots must comprehend intrinsic object properties (e.g., material, weight), action affordances (e.g., graspable, stackable), and physical constraints (e.g., stability, reachability, or an object's state like being closed). Despite their ubiquitous use in manipulation, we argue that off-the-shelf VLMs may lack this granular, physically-grounded understanding, as these specific prerequisites are often overlooked during training. Addressing this critical gap, we introduce PAC Bench, a comprehensive benchmark designed to systematically evaluate VLMs on their understanding of these core Properties, Affordances, and Constraints (PAC) from a task executability perspective. PAC Bench features a diverse dataset with over 30,000 annotations, comprising 673 real-world images (115 object classes, 15 property types, 1-3 affordances defined per class), 100 real-world humanoid-view scenarios and 120 unique simulated constraint scenarios across four tasks. Our evaluations reveal significant gaps in the ability of VLMs to grasp fundamental physical concepts, underscoring their current limitations for reliable robot manipulation and pointing to key areas that require targeted research. PAC Bench also serves as a standardized benchmark for rigorously evaluating VLM physical reasoning and guiding the development of more robust and physically grounded models for robot manipulation.</p>

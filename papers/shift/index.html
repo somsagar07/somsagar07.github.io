@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction — ICLR 2027 | Som Sagar</title>
+<meta name="description" content="SHIFT predicts how well different combinations of agents, tools, and instructions will work for each query, then runs only the system it selects.">
+<meta name="author" content="Som Sagar">
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+<link rel="canonical" href="https://somsagar07.github.io/papers/shift/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Som Sagar">
+<meta property="og:title" content="Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction — ICLR 2027 | Som Sagar">
+<meta property="og:description" content="SHIFT predicts how well different combinations of agents, tools, and instructions will work for each query, then runs only the system it selects.">
+<meta property="og:url" content="https://somsagar07.github.io/papers/shift/">
+<meta property="og:image" content="https://somsagar07.github.io/images/shift.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction — ICLR 2027 | Som Sagar">
+<meta name="twitter:description" content="SHIFT predicts how well different combinations of agents, tools, and instructions will work for each query, then runs only the system it selects.">
+<meta name="twitter:image" content="https://somsagar07.github.io/images/shift.png">
+<meta property="og:image:alt" content="SHIFT uses a learned policy and value function to search over agents, tools, and instructions before running the selected system.">
+<meta name="twitter:image:alt" content="SHIFT uses a learned policy and value function to search over agents, tools, and instructions before running the selected system.">
+<meta name="theme-color" content="#FAFAFA">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+<link rel="stylesheet" href="../../styles.css?v=5">
+<link rel="icon" type="image/png" href="../../images/profile_old.png">
+<link rel="apple-touch-icon" href="../../images/profile_old.png">
+<!-- GoatCounter: cookieless, no personal data, private dashboard -->
+<script data-goatcounter="https://somsagar.goatcounter.com/count"
+        async src="https://gc.zgo.at/count.js"></script>
+<meta name="citation_title" content="Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction">
+<meta name="citation_author" content="Som Sagar">
+<meta name="citation_author" content="Shasha Li">
+<meta name="citation_author" content="Hejie Cui">
+<meta name="citation_author" content="Ransalu Senanayake">
+<meta name="citation_author" content="Sercan Ö. Arık">
+<meta name="citation_publication_date" content="2027">
+<meta name="citation_online_date" content="2026/10/02">
+<meta name="citation_conference_title" content="International Conference on Learning Representations (ICLR)">
+<meta name="citation_arxiv_id" content="2610.04137">
+<meta name="citation_abstract_html_url" content="https://somsagar07.github.io/papers/shift/">
+<meta name="citation_language" content="en">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ScholarlyArticle",
+  "@id": "https://somsagar07.github.io/papers/shift/#article",
+  "name": "Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction",
+  "headline": "Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction",
+  "alternateName": "SHIFT",
+  "url": "https://somsagar07.github.io/papers/shift/",
+  "mainEntityOfPage": "https://somsagar07.github.io/papers/shift/",
+  "author": [
+    {
+      "@type": "Person",
+      "name": "Som Sagar",
+      "@id": "https://somsagar07.github.io/#person",
+      "url": "https://somsagar07.github.io/"
+    },
+    {
+      "@type": "Person",
+      "name": "Shasha Li"
+    },
+    {
+      "@type": "Person",
+      "name": "Hejie Cui"
+    },
+    {
+      "@type": "Person",
+      "name": "Ransalu Senanayake",
+      "url": "https://www.ransalu.com/"
+    },
+    {
+      "@type": "Person",
+      "name": "Sercan Ö. Arık"
+    }
+  ],
+  "datePublished": "2026-10-02",
+  "inLanguage": "en",
+  "description": "SHIFT predicts how well different combinations of agents, tools, and instructions will work for each query, then runs only the system it selects.",
+  "abstract": "A question about a single number in a report may need just one reader. Calculating how that number changed over time may also call for a calculator and a second agent to check the answer. How can a model decide which setup to use without trying each one? We train a small language model on the accuracy and cost of past runs. Given a new query, the model proposes ways to build a team of agents and predicts how well each design will work. SHIFT uses Monte Carlo tree search to compare those predictions before running the chosen design. Across 9,193 tasks on six benchmarks, SHIFT achieved 79.9% mean accuracy, 7.2 percentage points above the strongest of 17 baselines. A lower-cost version reached 74.5% while using 32% fewer execution tokens than that baseline.",
+  "keywords": [
+    "multi-agent systems",
+    "large language models",
+    "agent harnesses",
+    "Monte Carlo tree search",
+    "reinforcement learning"
+  ],
+  "identifier": {
+    "@type": "PropertyValue",
+    "propertyID": "arXiv",
+    "value": "2610.04137"
+  },
+  "sameAs": "https://arxiv.org/abs/2610.04137",
+  "encoding": {
+    "@type": "MediaObject",
+    "contentUrl": "https://arxiv.org/pdf/2610.04137",
+    "encodingFormat": "application/pdf"
+  },
+  "isPartOf": {
+    "@type": "CreativeWork",
+    "name": "International Conference on Learning Representations (ICLR) 2027"
+  },
+  "image": "https://somsagar07.github.io/images/shift.png",
+  "isAccessibleForFree": true
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Som Sagar",
+      "item": "https://somsagar07.github.io/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Publications",
+      "item": "https://somsagar07.github.io/papers/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "SHIFT",
+      "item": "https://somsagar07.github.io/papers/shift/"
+    }
+  ]
+}
+</script>
+</head>
+<body class="paper-page">
+<button type="button" id="theme-toggle-btn" aria-label="Toggle dark mode"><span class="material-icons" aria-hidden="true" id="themeToggleIcon">light_mode</span></button>
+<table style="max-width: 900px; width: 90%; margin: auto;" border="0" cellspacing="0" cellpadding="0"><tr><td>
+<nav class="breadcrumb"><a href="../../">Som Sagar</a> &rsaquo; <a href="../../papers/">Publications</a> &rsaquo; SHIFT</nav>
+<main>
+<article>
+<h1>Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction</h1>
+<p class="paper-meta"><b>Som Sagar</b>, Shasha Li, Hejie Cui, Ransalu Senanayake, Sercan Ö. Arık<br>
+Accepted to the <em>International Conference on Learning Representations (ICLR) 2027</em></p>
+<p><a href="https://arxiv.org/pdf/2610.04137" class="btn btn-publication" target="_blank" rel="noopener"><span class="material-icons" aria-hidden="true">picture_as_pdf</span> PDF</a>
+<a href="https://arxiv.org/abs/2610.04137" class="btn btn-publication" target="_blank" rel="noopener"><span class="material-icons" aria-hidden="true">open_in_new</span> arXiv</a></p>
+<p class="description">SHIFT predicts how well different combinations of agents, tools, and instructions will work for each query, then runs only the system it selects.</p>
+<p style="text-align:center;margin:14px 0;"><a href="../../images/shift.png"><img src="../../images/shift.png" width="1392" height="580" decoding="async" alt="SHIFT uses a learned policy and value function to search over agents, tools, and instructions before running the selected system." style="max-width:100%;height:auto;border-radius:8px;"></a></p>
+<h2>Summary</h2>
+<p>A question about a single number in a report may need just one reader. Calculating how that number changed over time may also call for a calculator and a second agent to check the answer. How can a model decide which setup to use without trying each one?</p>
+<p>We train a small language model on the accuracy and cost of past runs. Given a new query, the model proposes ways to build a team of agents and predicts how well each design will work. SHIFT uses Monte Carlo tree search to compare those predictions before running the chosen design.</p>
+<p>Across 9,193 tasks on six benchmarks, SHIFT achieved 79.9% mean accuracy, 7.2 percentage points above the strongest of 17 baselines. A lower-cost version reached 74.5% while using 32% fewer execution tokens than that baseline.</p>
+<h2>BibTeX</h2>
+<pre class="bib-static">@inproceedings{sagar2027dynamic,
+  title     = {Dynamic Harness Search: Building Multi-Agent Systems Per-Query via Prediction},
+  author    = {Sagar, Som and Li, Shasha and Cui, Hejie and Senanayake, Ransalu and Arık, Sercan Ö.},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2027},
+  url       = {https://arxiv.org/abs/2610.04137}
+}</pre>
+<h2>Topics</h2>
+<p class="topics">multi-agent systems, large language models, agent harnesses, Monte Carlo tree search, reinforcement learning</p>
+</article>
+<div class="author-box">
+<p style="margin:0 0 6px 0;"><strong>About the author.</strong> <a href="../../">Som Sagar</a> is a computer science PhD student at
+<strong>Arizona State University</strong>, advised by <a href="https://www.ransalu.com/">Ransalu Senanayake</a> in the
+LENS Lab. He works on <strong>reinforcement learning for post-training and agentic
+LLM systems</strong>, and on <strong>failure diagnosis, red teaming, and safety evaluation of foundation models,
+vision-language models, and robot manipulation policies</strong>.</p>
+<p style="margin:0;"><a href="../../" class="btn"><span class="material-icons">home</span> Homepage</a>
+<a href="../../papers/" class="btn"><span class="material-icons">library_books</span> All publications</a>
+<a href="../../data/Sagar_CV.pdf" class="btn" target="_blank" rel="noopener"><span class="material-icons">description</span> CV</a>
+<a href="https://scholar.google.com/citations?user=qWxEX0QAAAAJ&amp;hl=en" class="btn"><span class="material-icons">school</span> Google Scholar</a></p>
+</div>
+
+</main>
+</td></tr></table>
+<footer class="site-footer">
+<nav class="footer-nav"><a href="../../">Som Sagar</a> &middot; <a href="../../papers/">Publications</a> &middot; <a href="../../cv/">CV</a></nav>
+</footer>
+
+<script>
+(function(){
+  var i=document.getElementById('themeToggleIcon'), b=document.getElementById('theme-toggle-btn');
+  if(localStorage.getItem('theme')==='dark'){document.body.classList.add('dark'); if(i)i.textContent='dark_mode';}
+  if(b)b.addEventListener('click',function(){document.body.classList.toggle('dark');
+    var d=document.body.classList.contains('dark'); if(i)i.textContent=d?'dark_mode':'light_mode';
+    localStorage.setItem('theme',d?'dark':'light');});
+})();
+</script>
+</body>
+</html>
